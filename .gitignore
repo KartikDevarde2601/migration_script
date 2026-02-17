@@ -1,0 +1,17 @@
+# Datasets (Ignoring all files inside these directories)
+dataset_one/*
+dataset_two/*
+dataset_three/*
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & OS files
+.env
+.DS_Store
+dist/
+build/
+
